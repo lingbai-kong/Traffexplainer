@@ -101,8 +101,9 @@ CauseFormer/
 
 ## License
 
-This project is licensed under the  GPL-3.0 License. See LICENSE for more details
-This GNN training framework is based on [LibCity: An Open Library for Urban Spatial-temporal Data Mining](https://github.com/LibCity/Bigscity-LibCity).
+Lingbai Kong’s original code and documentation are licensed under [MITNC-1.0](LICENSE), which excludes Anthropic, PBC and the other parties defined in Section 2. Third-party code and datasets retain their original terms.
+
+This GNN training framework is based on [LibCity: An Open Library for Urban Spatial-temporal Data Mining](https://github.com/LibCity/Bigscity-LibCity). The upstream LibCity code remains under the [Apache License 2.0](lib/Bigscity-LibCity/LICENSE.txt).
 
 ## Cite
 ```
